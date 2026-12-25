@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://dev.lanexa.fr"><img src="https://img.shields.io/badge/Portfolio-dev.lanexa.fr-000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://lucasschimmel.fr"><img src="https://img.shields.io/badge/Portfolio-lucasschimmel.fr-000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://x.com/_lfg_lucas"><img src="https://img.shields.io/badge/Twitter-_lfg_lucas-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://discord.gg/3W5JanuCvd"><img src="https://img.shields.io/badge/Discord-Lanexa-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <a href="https://www.youtube.com/@LFG-Lucas"><img src="https://img.shields.io/badge/YouTube-LFG--Lucas-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
