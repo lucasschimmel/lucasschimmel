@@ -90,7 +90,7 @@
 </div>
 <br>
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lucasschimmel&theme=github-dark-blue&hide_border=true" height="170" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lucasschimmel&theme=github-dark-blue&hide_border=true&mode=daily" height="170" alt="GitHub Streak" />
 </div>
 
 <div align="center">
