@@ -85,7 +85,7 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucasschimmel&show_icons=true&theme=github_dark&hide_border=true&hide=issues&count_private=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lucasschimmel&theme=github_dark" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasschimmel&layout=compact&theme=github_dark&hide_border=true&count_private=true" height="170" alt="Top Languages" />
 </div>
 <br>
